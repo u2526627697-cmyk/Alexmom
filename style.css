@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body{
+    background: linear-gradient(black);
+    height: 100vh;
+  background-attachment: fixed;
+}
+h1{
+    align-items: center;
+    margin-left: 40%;
+    margin-top: 3%;
+    color: white;
+    font-size: 40px;
+    font-style: italic;
+    letter-spacing: 1px;
+    
+}
+#contact{
+    padding: 2rem 0;
+}
+.row{
+    background-color: white;
+    margin: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    box-shadow: 5px 5px 25px white;
+    padding: 2rem 3rem ;
+    border-radius: 50px;
+    margin-top: 10rem;
+    column-gap: 2rem;
+}
+#contact .row input , #contact .row textarea{
+    display: block;
+    width: 80%;
+    margin: 20px 0;
+    padding: 10px;
+    outline: none;
+    background-color: whitesmoke;
+    border-radius: 5%;
+    border: 1px solid white;
+
+}
+
+.row .button{
+    background-color:black;
+    font-size: 180%;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 2px;
+    color: white;
+    font-style: italic;
+    
+
+}
